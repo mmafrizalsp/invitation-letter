@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f6f1e8;
+    color: #4a3426;
+}
+
+#opening-screen {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg,#0d0d0d,#3d3021);
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.opening-card {
+    text-align: center;
+    color: white;
+}
+
+.opening-card h1 {
+    font-family: 'Great Vibes';
+    font-size: 64px;
+    margin: 20px 0;
+}
+
+button {
+    margin-top: 20px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg,#c79b5d,#f2d4a0);
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hero {
+    height: 100vh;
+    background: url('assets/bg.jpg') center/cover;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes';
+    font-size: 90px;
+}
+
+.hero span {
+    font-size: 40px;
+}
+
+.section {
+    padding: 80px 20px;
+}
+
+.card {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,215,170,0.5);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.card h2 {
+    font-family: 'Cormorant Garamond';
+    font-size: 40px;
+    color: #a9743a;
+    margin-bottom: 20px;
+}
+
+.couple {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.person {
+    width: 400px;
+}
+
+.person img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 5px solid #d6b27d;
+}
+
+.event {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.gallery {
+    text-align: center;
+}
+
+.gallery h2 {
+    font-family: 'Cormorant Garamond';
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 24px;
+    border-radius: 30px;
+    background: #a9743a;
+    color: white;
+    text-decoration: none;
+}
+
+#countdown {
+    font-size: 42px;
+    font-weight: bold;
+    color: #a9743a;
+}
+
+.closing h1 {
+    font-family: 'Great Vibes';
+    font-size: 72px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 60px;
+    }
+
+    .opening-card h1 {
+        font-size: 44px;
+    }
+
+    .card {
+        padding: 28px;
+    }
+}

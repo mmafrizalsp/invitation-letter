@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Wedding of Rizka & Abdur</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="ambient-particles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<div id="opening-screen">
+    <div class="opening-overlay"></div>
+
+    <div class="opening-box">
+        <p class="bismillah">✦ Bismillahirrahmanirrahim ✦</p>
+
+        <p class="opening-label">THE WEDDING OF</p>
+
+        <h1 class="opening-couple">
+            Rizka <span>&</span> Abdur
+        </h1>
+
+        <div class="divider"></div>
+
+        <p>Kepada Yth.</p>
+        <h2 id="guestName">Bapak/Ibu/Saudara/i</h2>
+
+        <p class="invite-text">
+            Tanpa mengurangi rasa hormat,<br>
+            kami mengundang Anda untuk hadir.
+        </p>
+
+        <button id="openBtn" aria-label="Buka undangan">Buka Undangan</button>
+    </div>
+</div>
+
+<audio id="music" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn" aria-label="Putar atau jeda musik" aria-pressed="false">🎵</button>
+
+<section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h4>THE WEDDING OF</h4>
+        <h1>Rizka</h1>
+        <span>&</span>
+        <h1>Abdur</h1>
+        <p>25 Juni 2026</p>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Assalamu’alaikum Wr. Wb.</h2>
+    <p>
+        Maha Suci Allah yang telah menciptakan makhluk-Nya berpasang-pasangan.
+        Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan
+        pernikahan putra-putri kami.
+    </p>
+</section>
+
+<section class="couple">
+    <div class="person">
+        <div class="profile-photo bride-photo"></div>
+        <h2>Rizka Indah Utami</h2>
+        <p>Putri dari</p>
+        <p>Bapak H. Hermadi & Ibu Hj. Siti Juairiah</p>
+    </div>
+
+    <div class="person">
+        <div class="profile-photo groom-photo"></div>
+        <h2>Abdur Rahman</h2>
+        <p>Putra dari</p>
+        <p>Bpk. H.M. Syairazi (Alm) & Ibu Asnaniah</p>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Menuju Hari Bahagia</h2>
+    <div id="countdown"></div>
+</section>
+
+<section class="timeline">
+    <div class="event">
+        <h3>AKAD</h3>
+        <p>25 Juni 2026</p>
+        <p>08:00 WITA</p>
+    </div>
+
+    <div class="event">
+        <h3>RESEPSI</h3>
+        <p>25 Juni 2026</p>
+        <p>09:00 WITA</p>
+    </div>
+</section>
+
+<section class="gift">
+    <h2>Amplop Digital</h2>
+
+    <div class="bank-card">
+        <p>Bank BRI</p>
+        <h3 id="rek1">xxxxxxxxxxxxxx</h3>
+        <button onclick="copyText('rek1')">Copy</button>
+    </div>
+
+    <div class="bank-card">
+        <p>Bank BCA</p>
+        <h3 id="rek2">xxxxxxxxxxxxxx</h3>
+        <button onclick="copyText('rek2')">Copy</button>
+    </div>
+</section>
+
+<section class="location section">
+    <h2>Lokasi Acara</h2>
+
+    <div class="location-card">
+        <p>Jl. Bir Ali RT. 001 RW. 001</p>
+        <p>Desa Banua Halat Kiri</p>
+        <p>Kecamatan Tapin Utara</p>
+
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d332.04343771661!2d115.15154416239119!3d-2.9234285491341923!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2de5a50064b76aa1%3A0x513d1dd15d7991c8!2sMushalla%20Al%20Mubarak!5e0!3m2!1sen!2sid!4v1781873513019!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <a
+            class="maps-btn"
+            href="https://maps.app.goo.gl/y2zoGya2WJLkCwiK6"
+            target="_blank"
+            rel="noopener">
+            📍 Buka di Google Maps
+        </a>
+    </div>
+</section>
+
+<section class="closing">
+    <h2>Terima Kasih</h2>
+    <p>Atas kehadiran dan doa restunya kami ucapkan terima kasih.</p>
+    <h1>Rizka & Abdur</h1>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
